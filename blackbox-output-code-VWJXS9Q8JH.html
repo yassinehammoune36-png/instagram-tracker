@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instagram Profile Tracker</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><i class="fab fa-instagram"></i> Instagram Tracker</h1>
+            <p>Track Instagram profiles and get insights</p>
+        </header>
+
+        <div class="search-section">
+            <div class="input-group">
+                <input type="text" id="usernameInput" placeholder="Enter Instagram username">
+                <button id="trackBtn"><i class="fas fa-search"></i> Track</button>
+            </div>
+        </div>
+
+        <div id="loading" class="loading hidden">
+            <div class="spinner"></div>
+            <p>Fetching data...</p>
+        </div>
+
+        <div id="profileCard" class="profile-card hidden">
+            <div class="profile-header">
+                <img id="profilePic" src="" alt="Profile Picture" class="profile-pic">
+                <div class="profile-info">
+                    <h2 id="displayName"></h2>
+                    <p id="username"></p>
+                    <p id="bio"></p>
+                </div>
+            </div>
+
+            <div class="stats-grid">
+                <div class="stat">
+                    <span id="followers" class="stat-number">0</span>
+                    <span class="stat-label">Followers</span>
+                </div>
+                <div class="stat">
+                    <span id="following" class="stat-number">0</span>
+                    <span class="stat-label">Following</span>
+                </div>
+                <div class="stat">
+                    <span id="posts" class="stat-number">0</span>
+                    <span class="stat-label">Posts</span>
+                </div>
+            </div>
+
+            <div class="activity-section">
+                <h3>Recent Activity</h3>
+                <div id="activityList" class="activity-list">
+                    <!-- Activity items will be populated here -->
+                </div>
+            </div>
+
+            <div class="track-history">
+                <h3>Tracking History</h3>
+                <ul id="historyList"></ul>
+            </div>
+        </div>
+
+        <div id="errorMsg" class="error hidden"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
